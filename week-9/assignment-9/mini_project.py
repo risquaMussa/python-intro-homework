@@ -7,7 +7,7 @@ if not API_KEY:
     print("API key not found!")
     exit()
 
-URL = "https://api.restcountries.com/countries/v5?response_fields=names.common,capitals,region,population&limit=100"
+URL = "https://api.restcountries.com/countries/v5"
 headers = {"Authorization": f"Bearer {API_KEY}"}
 
 def fetch_countries():
