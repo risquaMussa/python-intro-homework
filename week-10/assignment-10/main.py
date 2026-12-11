@@ -77,8 +77,8 @@ def process_data(records):
 
     return countries
 
-records = fetch_data()
-countries = process_data(records)
+# records = fetch_data()
+# countries = process_data(records)
 
 
 def display_results(results):
